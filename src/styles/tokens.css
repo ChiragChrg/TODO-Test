@@ -1,0 +1,85 @@
+/* Design tokens. The theme follows the system light/dark setting. */
+:root {
+  color-scheme: light dark;
+
+  /* Wallpaper */
+  --wall-base: #f3e7f7;
+  --wall-a: #ff9a8b;
+  --wall-b: #a18cd1;
+  --wall-c: #5ee7df;
+
+  /* Glass */
+  --glass: rgba(255, 255, 255, 0.42);
+  --glass-strong: rgba(255, 255, 255, 0.64);
+  --glass-fallback: rgba(255, 255, 255, 0.9);
+  --glass-line: rgba(255, 255, 255, 0.7);
+  --glass-highlight: rgba(255, 255, 255, 0.5);
+  --glass-shadow: 0 8px 24px rgba(31, 22, 64, 0.1);
+  --blur: blur(22px) saturate(170%);
+  /* Grouped rows inside a glass sheet (not glass themselves: no glass in glass). */
+  --group-bg: rgba(255, 255, 255, 0.62);
+
+  /* Text: --ink-2 keeps >= 4.5:1 on the light glass */
+  --ink: #111114;
+  --ink-2: rgba(17, 17, 20, 0.66);
+  --ink-3: rgba(17, 17, 20, 0.32);
+  --sep: rgba(17, 17, 20, 0.1);
+
+  /* iOS system colours */
+  --tint: #007aff;
+  --tint-text: #0062d1;
+  --danger: #ff3b30;
+  --warn: #ff9500;
+  --ok: #34c759;
+  --overdue: #c4000f;
+
+  --seg-bg: rgba(118, 118, 128, 0.16);
+  --seg-active: #ffffff;
+  --switch-off: rgba(120, 120, 128, 0.24);
+  --dim: rgba(0, 0, 0, 0.2);
+
+  --radius: 18px;
+  --radius-sm: 12px;
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --wall-base: #0d0b1a;
+    --wall-a: #4b1f8a;
+    --wall-b: #0f4c5c;
+    --wall-c: #b04a6c;
+
+    --glass: rgba(28, 28, 38, 0.46);
+    --glass-strong: rgba(36, 36, 48, 0.68);
+    --glass-fallback: rgba(30, 30, 40, 0.94);
+    --glass-line: rgba(255, 255, 255, 0.14);
+    --glass-highlight: rgba(255, 255, 255, 0.08);
+    --glass-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    --group-bg: rgba(255, 255, 255, 0.07);
+
+    --ink: #f5f5f7;
+    --ink-2: rgba(245, 245, 247, 0.68);
+    --ink-3: rgba(245, 245, 247, 0.32);
+    --sep: rgba(255, 255, 255, 0.1);
+
+    --tint: #0a84ff;
+    --tint-text: #4aa3ff;
+    --danger: #ff453a;
+    --warn: #ff9f0a;
+    --ok: #30d158;
+    --overdue: #ff6961;
+
+    --seg-bg: rgba(118, 118, 128, 0.28);
+    --seg-active: #636366;
+    --switch-off: rgba(120, 120, 128, 0.36);
+    --dim: rgba(0, 0, 0, 0.45);
+  }
+}
